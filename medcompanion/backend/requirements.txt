@@ -1,0 +1,25 @@
+# Core
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+pydantic-settings==2.7.1
+pydantic==2.10.5
+
+# Database (SQLite)
+sqlalchemy==2.0.29
+
+# Telegram Bot
+python-telegram-bot==21.10
+
+# Google AI / ADK
+google-generativeai==0.8.4
+google-adk==0.1.0
+
+# Video Analysis
+opencv-python-headless==4.11.0.86
+mediapipe>=0.10.0
+
+# Utilities
+httpx==0.28.1
+python-multipart==0.0.20
+openai==1.57.2

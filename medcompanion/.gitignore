@@ -1,0 +1,39 @@
+﻿#  Runtime / Generated 
+*.pyc
+__pycache__/
+.pytest_cache/
+*.db
+backend/api_usage.json
+backend/videos/
+backend/static/
+frontend/dist/
+frontend/node_modules/
+
+# ── Secrets ──
+.env
+config.ini
+backend/.env
+frontend/.env
+*.json
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/components.json
+
+#  IDE 
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#  OS 
+Thumbs.db
+.DS_Store
+
+#  MediaPipe model (auto-downloads) 
+backend/analysis/pose_landmarker.task
+
+#  Logs 
+*.log
+*.txt
+!README.txt
+!requirements.txt

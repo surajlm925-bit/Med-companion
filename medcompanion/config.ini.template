@@ -1,0 +1,22 @@
+# ============================================
+#   MedCompanion Configuration
+# ============================================
+#
+# HOW TO GET YOUR KEYS:
+#
+# 1. OpenAI API Key ($5 credit = 5000+ video analyses)
+#    Go to: https://platform.openai.com/api-keys
+#    Create new key, copy paste below
+#
+# 2. Telegram Bot Token (free)
+#    Open Telegram, message @BotFather
+#    Send /newbot, follow steps, copy token below
+#
+# 3. ngrok URL (free, changes each session)
+#    Run NGROK.bat first, copy the https URL below
+#
+# ============================================
+
+OPENAI_API_KEY=sk-paste-your-key-here
+TELEGRAM_BOT_TOKEN=paste-your-token-here
+NGROK_URL=https://paste-ngrok-url-here.ngrok-free.app
